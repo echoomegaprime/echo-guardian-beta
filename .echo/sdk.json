@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "echo-guardian-beta",
+  "capabilities": [
+    "echo.guardian_beta.fleet_status",
+    "echo.guardian_beta.trigger_health_sweep",
+    "echo.guardian_beta.remediation_queue"
+  ],
+  "entrypoints": ["scripts/certforge_journey.py"],
+  "data_classification": "private",
+  "network": "none"
+}
